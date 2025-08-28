@@ -1,0 +1,83 @@
+.file-upload-container {
+    border: 2px solid #ccc;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  
+    .upload-section {
+      margin-bottom: 20px;
+      h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+      input[type="file"] {
+        margin-bottom: 10px;
+      }
+      button {
+        padding: 10px 20px;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+    }
+  
+    .download-section {
+      h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+      }
+  
+      .file-list {
+        margin-bottom: 20px;
+  
+        .file-item {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 5px;
+          border-bottom: 1px solid #ccc;
+  
+          span {
+            font-size: 18px;
+          }
+        }
+      }
+  
+      button {
+        padding: 10px 20px;
+        background-color: #2196f3;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 4px;
+        &:disabled {
+          background-color: #ccc;
+          cursor: not-allowed;
+        }
+      }
+    }
+  }
+  .upload-section {
+    margin: 20px; /* Add some margin around the section */
+  }
+  
+  .upload-section h2 {
+    margin-bottom: 10px; /* Add space below the heading */
+  }
+  
+  .upload-section .input-group {
+    margin-bottom: 15px; /* Add space below the file input */
+  }
+  
+  .upload-section .button-group button {
+    margin-right: 10px; /* Add space between buttons */
+  }
+  
+  .upload-section .button-group button:last-child {
+    margin-right: 0; /* Remove margin for the last button */
+  }
+  
